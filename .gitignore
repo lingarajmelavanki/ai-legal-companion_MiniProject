@@ -75,3 +75,7 @@ GSD-STYLE.md
 PROJECT_RULES.md
 VERSION
 model_capabilities.yaml
+
+# Local Research Paper Drafts & Word Lock Files
+LEXORA_IEEE_Research_Paper*.docx
+~$*.docx
